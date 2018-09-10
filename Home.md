@@ -1,1 +1,1 @@
-[Sept 4-7](https://github.com/dylanbien/Portfolio/wiki/Week-3)
+[Sept 4-7](https://github.com/dylanbien/Portfolio/wiki/Sept-4-to-7)
