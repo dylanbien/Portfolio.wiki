@@ -1,0 +1,1 @@
+Monday- The first day of the week was filled with a variety of tasks. I began the day working on hardware. Following the GitHub readme file, my group and I were tasked with setting up the wires to the 
