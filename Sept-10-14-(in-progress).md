@@ -1,1 +1,3 @@
-Monday- The first day of the week was filled with a variety of tasks. I began the day working on hardware. Following the GitHub readme file, my group and I were tasked with setting up the wires to the 
+Monday- The first day of the week was filled with a variety of tasks. I began the day working on hardware. Following the GitHub readme file, my group and I were tasked with setting up the wires to the perpetual motion project example. The largest difficulty we faced was figuring out how to power some of the sensors. The power, group, and sensor ports were not obvious and so we had to do some trial and error to get it working. Following, I worked on cleaning up the last of the circuit boards. I used the fancy solder again to clean the individual tabs on the board. The largest issue I faced was melting one of the wire ports. The counter this, I used pliers to bend the pins far away and not heat up the plastic covering of the wire ports. 
+
+Tuesday- 
