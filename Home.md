@@ -1,1 +1,1 @@
-[Week 3]()
+[Week 3](https://github.com/dylanbien/Portfolio/wiki/Week-3)
