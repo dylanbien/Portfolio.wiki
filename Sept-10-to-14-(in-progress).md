@@ -8,7 +8,6 @@ Wednesday- I spent the beginning of the day reviewing and ensuring the hardware 
 ex of helper code:
 
 def go_home(self):
-
     self.goHome()
 
 
