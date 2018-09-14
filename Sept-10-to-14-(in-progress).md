@@ -6,7 +6,9 @@ Tuesday- Tuesday consisted of an organizational day. I began the day by finishin
 Wednesday- I spent the beginning of the day reviewing and ensuring the hardware was correct. This included sending power to a few terminals that didn't have them, including the sensors. I also switched out a few boards and servos that were not working. Following, I got with my partner and went through the Perpetual Motion code line by line. The initial errors we saw were from the ramp object, of the stepper class. Looking through the stepper class, I noticed a funny thing. The class was written in camel case (goHome), yet it extends a class called motor.py, that uses underscores (go_home). The code was all confused and was not running the ramp. To fix this, I created helper functions that were named with underscored and called a camel case function. Once I got this running, I began reviewing the main.py code that was related to the ramp. I was becoming familiar with the code, just as the period ended.
 
 ex of helper code:
+
 dir go_home (self)
+
     self.goHome()
 
 
