@@ -3,7 +3,8 @@ Monday- Monday I was tasked with getting the auto function working. In the auto 
 Tuesday- On this day I attempted to get the sensors working. Initially, the calls we were using were not even registering the sensors. 
 
 
-'''python
+```python3
+
 #inital calls used
 ramp.getIOState(1,4)
 ramp.getIOState(1,5)
@@ -12,11 +13,10 @@ ramp.getIOState(1,5)
 ramp.getGPIOState(0,0)
 ramp.getGPIOState(0,1)
 
-'''
+```
 
 Wednesday- I was absent this day due to an important Jewish holiday.
 
 Thursday-
 
 Friday-
-
