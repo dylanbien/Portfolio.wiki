@@ -17,6 +17,6 @@ ramp.getIOState(0,1)
 
 Wednesday- I was absent this day due to an important Jewish holiday.
 
-Thursday-
+Thursday-Thursday I was gone for a high school water polo tournament in Orange County
 
-Friday-
+Friday-Additionally, I was gone friday for day two of that tournament
