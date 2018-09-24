@@ -20,3 +20,7 @@ Wednesday- I was absent this day due to an important Jewish holiday.
 Thursday-Thursday I was gone for a high school water polo tournament in Orange County
 
 Friday-Additionally, I was gone friday for day two of that tournament
+
+**below is an image of the GUI used for the perpetual motion code
+
+![Perpetual Motion Gui](https://github.com/dylanbien/Portfolio/wiki/images/IMG_8650.jpg)
