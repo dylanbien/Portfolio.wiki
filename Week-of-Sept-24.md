@@ -5,3 +5,11 @@ Tuesday- Knowing that the arm still didn't work, I began the day combing through
 Wednesday- Once again I arrived to class with nothing working. I began first by writing a basic code to test the outputs of the sensor used to home the device. Running the code revealing some troubling information: even when the metal ball was on the sensor, it often returned false. Running the same code with different sensors revealed the same result, yet running it on a different device resulted in the correct readings. This made me think it is an issue with the software, not the hardware. Taking a break, I began to work on the magnet. I wrote a basic code that ran through the different PWM values and concluded that the best values were 1500 (on) and 1700 (off). However, running the main code result in the magnet only working sometimes. To determine the issue, my partner and I plugged in the logical analyzer. This provided even more troubling results: no matter the pin we send to, 4, 5, and 6 all result in PWM pins. This seems to be a board issue and something I hoped to work on Thursday.
 
 Thursday- On Thursday, I spent a good amount of time checking the board setup with the stepper motor. I wrote a basic code that would turn the motor on then off 4 times. Just as the many other aspects of this system, it did not work. The motor would sometimes move the correct amount, but often times move too little. Trying it with different stepper motors didn't change anything and it continued to glitch and not work. After so many issues,  I believe there may be a problem with either the physical board or the main code, board.py. Just as I was about to take off the individual boards and test them, class ended. 
+
+
+
+
+
+![Robotic Arm](https://github.com/dylanbien/Portfolio/wiki/images/sept24_1.jpg)
+
+![Stepper Motor](https://github.com/dylanbien/Portfolio/wiki/images/sept24_2.jpg)
