@@ -9,7 +9,7 @@ Thursday- On Thursday, I spent a good amount of time checking the board setup wi
 Friday- After finally concluding that the board was broken, my partner and I began by switch it out. First, we switched out the slush engine and began testing our code. We ran the basic stepper movement and it was still only somewhat reliable. Next, we took out an image from another board which contained a fully working robotic arm code and plugged it into our system. Sadly, anytime we ran the code, it froze. We tried moving the ports around and changing where the power came from...but nothing. After asking a mentor, we learning it was because we had been using a version B of the raspberry pi, not a version B+. We then switched the raspberry pi and set the new board up. The period ended before we got to test the new setup. With nearly all new parts, this will help ensure that the hardware is not the issue, If it still doesn't work, we can switch out the cyprus chip and the main board that it is plugged into. Additionally, we can continue testing with working code to see if that works. The final test we can do would be to plug our robotic arm into an entirely different setup and see if that works. These are all tests that my partner and I plan on running when next week comes around.
 
 
-**The robotic are we have been programming
+**The robotic arm we have been programming
 
 ![Robotic Arm](https://github.com/dylanbien/Portfolio/wiki/images/sept24_1.jpg)
 
