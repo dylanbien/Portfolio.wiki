@@ -2,3 +2,8 @@ Monday- Monday I arrived with high hopes and excitement to get my device working
 
 Tuesday- Tuesday was an extremely successful day. My partner and I began the day by switching out the broken sensor we had identified on Monday. We tested all the functions with this new sensor and they worked perfectly. At this point, we began cleaning up the auto code. We noticed that the arm would sometimes miss the desired position. To fix this, we created a loop that would run the dropping and picking up actions multiple times. Additionally, we raised the sensors so that they would always sense the ball (they were too low and would sometimes miss it). Following, my partner and I did some work on the Kivy. We notice that when the button was pressed it didn’t change color even through we wanted it to. To alleviate this issue, we tried using helper function and creating new events. While we didn’t get this problem fixed, my partner and I will continue to work on it in the future.
 
+```python3
+#a loop created that would attempt to pick up a ball multiple times if necessary
+
+
+```
