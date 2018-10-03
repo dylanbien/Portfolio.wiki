@@ -5,5 +5,16 @@ Tuesday- Tuesday was an extremely successful day. My partner and I began the day
 ```python3
 #a loop created that would attempt to pick up a ball multiple times if necessary
 
+while (self.isBallOnTallTower() and i <=3) :
+                self.pickUpBall()
+                i += 1
+                sleep(1.5)
+            
+            if (not self.isBallOnTallTower() ) :
+                sleep(.5)
+                self.setArmPosition(lowerTowerPosition)
+                sleep(2)
+                self.dropBall('tall')
+                sleep(.5)
 
 ```
