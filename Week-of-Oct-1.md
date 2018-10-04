@@ -18,3 +18,5 @@ while (self.isBallOnTallTower() and i <=3) :
                 sleep(.5)
 
 ```
+
+Wednesday- Wedndesday I arrived with a new task assigned: set up a new system with which all computer programmers in the academy will use. One of the biggest issues we have had is an inability to easily debug code. This is because there are no extremely useful IDEs that can be used on the Raspberry Pi. To alleviate this, the teacher created an image that could be put on tablets that would be able to run and connect to our Raspberry Pis. First, I would plug the tablet into the the new image and set up the reboot system. I would select the new image and download its information onto the tablet. The download would take about 15 minutes; following, I would rename the tablet and plug it in to charge. While the image was downloading, my partner and I went around the DPEA looking for more tablets and accessories. We went into the storage above and crawled through and underneath the arcade games. We came up with 18 tablet, 18 chargers, and about 8 keyboards.
