@@ -28,4 +28,4 @@ Friday- Once all the devices were set up, it was time to begin getting used to a
 **a snapshot of the new IDE Pycharm's icon that I will be using
 
 
-![Robotic Arm](https://github.com/dylanbien/Portfolio/wiki/images/Oct1_1)
+![Robotic Arm](https://github.com/dylanbien/Portfolio/wiki/images/oct1_1.jpeg)
