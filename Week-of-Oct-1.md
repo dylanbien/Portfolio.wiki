@@ -25,7 +25,7 @@ Thursday- Once all the devices had been set up, I had to assign them to all the 
 
 Friday- Once all the devices were set up, it was time to begin getting used to and using them. After acquiring my own device and connecting all the ports, I began connecting the required apps. The first one was a terminal called GitKraken. This is an extended version of the basic terminal but has much more functionality. I am able to view all the different branches at once and seamlessly switch between them. I can also commit, add, and push simply. Following, I set up PyCharm, an IDE (integrated development environment). As mentioned in previous days, the main purpose of this is to have the ability to debug our code. After, I attempted to connect a RaspberryPi to my tablet. In order to do this, I had to change the static IP address of my device. I was in the middle of doing this when I had to leave early for a water polo tournament in Palos Verdes.
 
-**a snapshot of the new IDE Pycharm's icon that I will be using
+**a snapshot of the new IDE Pycharm's icon
 
 
 ![PyCharm](https://github.com/dylanbien/Portfolio/wiki/images/oct1_1.jpeg)
