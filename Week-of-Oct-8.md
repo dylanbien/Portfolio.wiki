@@ -1,5 +1,7 @@
-Monday- continued setting up tablets
+Monday- I arrived on Monday with the goal of finishing up connecting the tablet to my RaspberryPi. First, I manually changed the IP address of the PI to 172.12.21.2. By giving all the PIs the same IP address, tablets can be connected to any pi and interface with all of them. Following, I had to install a few packages which allowed the PI ton interface with the tablets. I installed using the command line: sudo apt-get install realvnc-vnc-server realvnc-vnc-viewer. This command downloaded a number of things and took about 5-10 minutes to complete. After, I went back to the tablet and changed a few last minute settings. I hardcoded this new IP address and set the login username as PI. Once this was done, I attempted to interface with the Pi and it worked! At this point, it was time to try running a code. I opened the flappy bird code and set it up to connect with the Pi. It ran, but only on a monitor, not the mirror on the tablet. My partner and I worked to solve this issue by changing a variety of settings on both the Pi and the tablet but had no such luck.
 
-Tuesday- Tuesday I arrived late because I was sick and then had a meeting with my counselor. For this reason I missed nearly all Engineering.
+Tuesday- For a number of reasons I was only in Engineering for 30 minutes on Thursday. In those 30 minutes, however, I got much done. In regards to yesterdays issue, someone figured we needed to enable the direct capture mode, a change I made immediately. The flappy bird code worked perfectly so I attempted to get some of our project examples working. After setting it up and running it, the GUI seemed to be messed up. The buttons seemed to respond when seemingly random parts of the screen were clicked. I figured out that the GUI seemed perfectly flipped across the center-horizontal axis. This is an issue with the Kivy and one I was working to fix until class ended.
+
+
 
  
