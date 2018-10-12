@@ -12,7 +12,9 @@ Friday- I was gone Friday due to a water polo trip. I left to the east coast- Jo
 
 
 **An image of my edits overlapped with the initial stepper.py
+
 -Green is added
+
 -Red is deleted
 
 ![Stepper.py](https://github.com/dylanbien/Portfolio/wiki/images/oct_8_1.png)
