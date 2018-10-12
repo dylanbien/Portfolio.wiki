@@ -11,4 +11,4 @@ Friday-
  
 
 
-![Stepper.py](https://github.com/dylanbien/Portfolio/wiki/images/oct_8_1)
+![Stepper.py](https://github.com/dylanbien/Portfolio/wiki/images/oct8_1)
