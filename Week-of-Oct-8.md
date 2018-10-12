@@ -5,10 +5,14 @@ Tuesday- For a number of reasons I was only in Engineering for 30 minutes today.
 
 Wednesday- Wednesday there was no Engineering due to the PreSat and Senior Activities.
 
-Thursday-
+Thursday- Thursday I was assigned with editing and commenting on the Stepper.py code, a class used to run stepper motors. 
 
-Friday-
+Friday- I was gone Friday due to a water polo trip. I left to the east coast- Johns Hopkins University- on a recruiting trip to meet the team and check out the school.
  
 
+
+**An image of my edits overlapped with the initial stepper.py
+-Green is added
+-Red is deleted
 
 ![Stepper.py](https://github.com/dylanbien/Portfolio/wiki/images/oct_8_1.png)
