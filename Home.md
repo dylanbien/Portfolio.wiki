@@ -1,4 +1,4 @@
-[Week of Oct. 8](https://github.com/dylanbien/Portfolio/wiki/Week-of-Oct-8)
+[Week of Oct. 8](https://github.com/dylanbien/Portfolio/wiki/Week-6:-Oct-8)
 
 [Week of Oct. 1](https://github.com/dylanbien/Portfolio/wiki/Week-of-Oct-1)
 
