@@ -1,3 +1,5 @@
+[Week of Oct. 15](https://github.com/dylanbien/Portfolio/wiki/Week-7:-Oct-15)
+
 [Week of Oct. 8](https://github.com/dylanbien/Portfolio/wiki/Week-6:-Oct-8)
 
 [Week of Oct. 1](https://github.com/dylanbien/Portfolio/wiki/Week-5:-Oct-1)
