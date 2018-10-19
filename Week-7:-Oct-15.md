@@ -8,5 +8,6 @@ Thursday- I was gone from school Thursday due to a water polo tournament in San 
 
 Friday- Additionally, I was gone Friday for the second day of this tournament
 
+**the table which reveals how the bit values correlate to the micro-steps
 
 ![Table 1](https://github.com/dylanbien/Portfolio/wiki/images/oct_15_1.png)
