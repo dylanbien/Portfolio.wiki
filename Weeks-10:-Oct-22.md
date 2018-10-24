@@ -8,8 +8,10 @@ Thursday- I was gone Thursday as I was on the fall field trip in San Fransisco
 
 Friday- Friday was the second day of the field trip, and thus I was still gone 
 
+**The delta arm that is being used on our project
 
-![Table 1](https://github.com/dylanbien/Portfolio/wiki/images/Oct22_1.jpeg)
+![Delta Arm](https://github.com/dylanbien/Portfolio/wiki/images/Oct22_1.jpeg)
 
+**The hardware underneath the project 
 
-![Table 1](https://github.com/dylanbien/Portfolio/wiki/images/Oct22_2.jpeg)
+![Hardware](https://github.com/dylanbien/Portfolio/wiki/images/Oct22_2.jpeg)
