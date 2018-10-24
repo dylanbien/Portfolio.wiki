@@ -7,3 +7,9 @@ Wednesday- ******
 Thursday- I was gone Thursday as I was on the fall field trip in San Fransisco
 
 Friday- Friday was the second day of the field trip, and thus I was still gone 
+
+
+![Table 1](https://github.com/dylanbien/Portfolio/wiki/images/Oct22_1.jpeg)
+
+
+![Table 1](https://github.com/dylanbien/Portfolio/wiki/images/Oct22_2.jpeg)
