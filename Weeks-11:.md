@@ -1,0 +1,1 @@
+Monday- wrote magnetArm.py
