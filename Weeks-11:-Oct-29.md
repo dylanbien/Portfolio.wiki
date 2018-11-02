@@ -9,4 +9,4 @@ Thursday- On Thursday a number of kids from Brandon School stopped by to tour th
 Friday-
 
 
-![Robot Penguin Repo](https://github.com/dylanbien/Portfolio/wiki/images/Oct29_1.jpeg)
+![Robot Penguin Repo](https://github.com/dylanbien/Portfolio/wiki/images/Oct29_1.png)
