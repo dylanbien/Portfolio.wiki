@@ -6,5 +6,6 @@ Wednesday- I spent the majority of Wednesday commenting and combining display.py
 
 Thursday- I spend Thursday working on creating two separate screens for main.py. First, I worked with my partner on the Kivy file to create a new screen, called newGame, which contained a label and three buttons. The label will say something along the lines of “Select level to play a new game” and the three buttons will say easy, medium, and hard. Following, I worked to integrate this new screen into main.py. I created a new class called newGame which took the parameter of a screen. I then added this screen to the screen manager and set it as the first screen. Following, I began writing code that would switch to the main screen once a difficulty was selected. The bell rang as I was finishing up this code and just before I was able to test it. 
 
+**How I implimented more than 1 screen
 
 ![Screen implimentation code](https://github.com/dylanbien/Portfolio/wiki/images/nov_5_1.jpg)
