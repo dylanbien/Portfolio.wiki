@@ -6,7 +6,7 @@ Wednesday- I spent the majority of Wednesday commenting and combining display.py
 
 Thursday- I spend Thursday working on creating two separate screens for main.py. First, I worked with my partner on the Kivy file to create a new screen, called newGame, which contained a label and three buttons. The label will say something along the lines of “Select level to play a new game” and the three buttons will say easy, medium, and hard. Following, I worked to integrate this new screen into main.py. I created a new class called newGame which took the parameter of a screen. I then added this screen to the screen manager and set it as the first screen. Following, I began writing code that would switch to the main screen once a difficulty was selected. The bell rang as I was finishing up this code and just before I was able to test it. 
 
-Friday- Friday I got the chance to test my new code.
+Friday- Friday I got the chance to test my new code. After fixing a few issues it worked perfectly! It showed up with the label and the three buttons. When the buttons were pressed, I got the code to successfully switch to the main screen. After I got that working, I realized that the code only allows a user to imput 10 commands. I edited it so the code could take 22 commands. I did this by first creating another box layout where the images would be placed. I set this up immediately below the current box and edited the code so after 11 commands, the images began appearing in the second box. I tested this code and it work correctly. After, I worked to get 
 
 **How I implimented more than 1 screen
 
