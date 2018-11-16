@@ -9,5 +9,5 @@ Thursday- Thursday I worked to get the arm moving in an x,y,z plane. While I was
 Friday-
 
 
-
+**Code written to test the delta arm in a Cartesian plane
 ![Test code](https://github.com/dylanbien/Portfolio/wiki/images/Nov12_1.png)
