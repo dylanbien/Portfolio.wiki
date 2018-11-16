@@ -10,4 +10,4 @@ Friday-
 
 
 
-![Test code](https://github.com/dylanbien/Portfolio/wiki/images/nov12_1.jpg)
+![Test code](https://github.com/dylanbien/Portfolio/wiki/images/nov12_1.png)
