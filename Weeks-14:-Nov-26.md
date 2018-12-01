@@ -8,3 +8,30 @@ Thursday- Thursday I continued working to get the delta arm moving in the Cartes
 
 Friday- After speaking with the individual who wrote delta arm, and analyzing the code which transfers from an angle to a position, I learned that array zero_values takes the number of steps necessary to make each motor horizontal, and ninety_values takes the number of steps necessary to make the arm vertical. Realizing that these values were unique for each delta arm, my group began figuring out what these values are for each motor. In order to do so, we took the bottom part of the arm off and tested different positions. We learned that each motor takes approximately 6 steps to go horizontal and 106 to go vertical. We began testing out our coordinate system and were excited to see the arm moving successfully in a Cartesian plane. The only issue we noticed was that when an arm moved in the X and Y direction, it would move slightly in the Z direction. We believe this may be a slight rounding error and hope to investigate in the coming week. Additionally, we hope to get the server set up to send data and move the arm.
 
+#A brief code I wrote to test a range of functions on the delta arm
+```python3 
+
+from time import sleep
+import DeltaArm
+
+arm = DeltaArm.DeltaArm(0,1,2)
+arm.home_all()
+print("Sleep")
+sleep(5)
+print("Done homing")
+
+arm.compute_triple_inverse_kinematics(0,0, 0)
+sleep(1)
+
+arm.position_to_angle(0,-50)
+arm.angle_to_position(0,25)
+print('ready')
+arm.move_to_point(0,0,5)
+print('at 0,0,5')
+sleep(4)
+print('going')
+for i in [x*.4 for x in range(0,12)]:
+    arm.move_to_point(i,0,5)
+    sleep(2)
+    print(i)
+```
