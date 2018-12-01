@@ -35,3 +35,7 @@ for i in [x*.4 for x in range(0,12)]:
     sleep(2)
     print(i)
 ```
+
+
+**The basics of how the code transfers cartesian to angles (3 sphere are used)
+![Test code](https://github.com/dylanbien/Portfolio/wiki/images/Nov_23.png)
