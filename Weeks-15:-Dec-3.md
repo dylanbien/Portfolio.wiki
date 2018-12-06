@@ -2,6 +2,7 @@ What I have learned:
 
 1) Git hub
     a)a service dedicated to controlling and housing computer code
+
     b)how to move into a different location the computer and track to these locations on the code
     c)how to pull, add, commit, push
     d)fix and review merge conflicts
