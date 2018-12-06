@@ -39,5 +39,32 @@ What I have learned:
 
 4) Robotic Penguin
 
-    a)
+    a) Kivy- 
+
+        i) learned how to create multiple screens and how to transition between them
+
+        ii) practiced adding images and creating pop-ups
+
+        iii) implemented creative transition and learned how to send data between devices when a button is clicked
+
+
+    b) Main.py
+    
+        i) set up a UI where individuals selected commands and they were added to an array
+
+        ii) created a two-level queue where the user can see the commands they input
+
+        iii) implemented a for loop which runs through the command array and sends it to Pi.
+
+    c)Display.py
+
+        i) created a full sized screen with the desired background and a 13 by 7 grid
+    
+        ii)Added obstacles in a number of random locations
+
+        iii)added a player and goal to specific locations on the grid
+
+        iv) made it so the player can move forward and backward and turn left and right
+
+    d) Delta Arm
  
