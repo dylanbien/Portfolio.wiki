@@ -2,13 +2,13 @@ What I have learned:
 
 1) Git hub-
 
-    i)a service dedicated to controlling and housing computer code
+    a)a service dedicated to controlling and housing computer code
 
-    ii)how to move into a different location on the computer and track to these locations on the code
+    b)how to move into a different location on the computer and track to these locations on the code
 
-    iii)how to pull, add, commit, push
+    c)how to pull, add, commit, push
 
-    iv)fix and review merge conflicts
+    d)fix and review merge conflicts
 
 
 2) Stepper-
