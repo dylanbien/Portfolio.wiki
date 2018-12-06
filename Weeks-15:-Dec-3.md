@@ -66,5 +66,14 @@ What I have learned:
 
         iv) made it so the player can move forward and backward and turn left and right
 
-    d) Delta Arm
+    d) Delta Arm.py
+
+        i)looked through CAD file and determined necessary static variables
+
+        ii)learned how to home the arm and move motors individually
+
+        iii)got the cartesian plane set up and working
+
+        iv)thoroughly commented code for future users with descriptions of functions and print statements
  
+**at the moment the arm works in the cartesian plane but moves in a slight bowl formation...My group and I are working to get this issue fixed.
