@@ -77,3 +77,5 @@ What I have learned:
         iv)thoroughly commented code for future users with descriptions of functions and print statements
  
 **at the moment the arm works in the cartesian plane but moves in a slight bowl formation...My group and I are working to get this issue fixed.
+
+[Dylan Bienstock Junior Day Presentation](https://docs.google.com/presentation/d/1Nd_9ZJ74f-mJi5L6UEt0aTsOzYYSrdsjMuUrRWUIUBU/edit?usp=sharing)
