@@ -1,6 +1,6 @@
 What I have learned:
 
-1) Git hub
+1) Git hub-
 
     a)a service dedicated to controlling and housing computer code
 
@@ -11,7 +11,7 @@ What I have learned:
     d)fix and review merge conflicts
 
 
-2) Stepper
+2) Stepper-
 
     a)How to initialize in Python
 
@@ -22,7 +22,7 @@ What I have learned:
     d)moving a motor to a position
 
 
-3) Project Examples
+3) Project Examples-
 
     a)learned how to control PWM
 
