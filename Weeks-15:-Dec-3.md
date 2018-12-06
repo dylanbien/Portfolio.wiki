@@ -4,7 +4,7 @@ What I have learned:
 
     a)a service dedicated to controlling and housing computer code
 
-    b)how to move into a different location the computer and track to these locations on the code
+    b)how to move into a different location on the computer and track to these locations on the code
 
     c)how to pull, add, commit, push
 
