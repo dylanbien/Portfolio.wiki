@@ -5,7 +5,7 @@ Tuesday- Tuesday I continued working on an interface I created to test out a Del
 Wednesday- After doing some research at home, I figured the best way to store the data for a delta arm is through a named tuple. In doing so, I can assign values with a corresponding name to go with them. I added this to the code and got the input values on the screen to populate with saved values. After going to set up the arm, I learned that unfortunately, one can’t change values in a named tuple. For this reason, a different way to store data would need to be used. I ended up just creating a new class which houses this information. I got this code written and it now works correctly. In the future, I hope to begin setting up the testing page so that once users create an arm, they can easily test and move it around.
 
 ```python 3
-
+#The class I created to house the data for each Motor
 class MotorData:
     def __init__(self, port, angle, zero_value, ninety_value):
         self.port = port
