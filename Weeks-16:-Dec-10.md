@@ -6,5 +6,10 @@ Wednesday- After doing some research at home, I figured the best way to store th
 
 ```python 3
 
-print(hi)
+class MotorData:
+    def __init__(self, port, angle, zero_value, ninety_value):
+        self.port = port
+        self.angle = angle
+        self.zero_value = zero_value
+        self.ninety_value = ninety_value
 ```
