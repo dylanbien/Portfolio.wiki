@@ -13,3 +13,5 @@ class MotorData:
         self.zero_value = zero_value
         self.ninety_value = ninety_value
 ```
+
+Thursday- Thursday I worked on cleaning up and commenting on my final Delta Arm code! I began by opening the two different versions of Delta Arm that had been used in the past. I picked and choose the most relevant and cleaned up function, adding a release, is_busy, and move_all_different_position_steps to the current code I had been using. Following, I added a number of headers to the code, including those for the init function, steps functions, angle functions, and kinematic functions. After that, I did some testing to ensure that the code I wrote was working perfectly. I created an arm through the new named tuple method and it worked perfectly! Additionally, I helped finalize and review move to point in a straight line, a code which we got working near the end of class. Overall, I am excited to see how my new and improved Delta Arm gets used on existing and future projects.
