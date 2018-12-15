@@ -19,4 +19,5 @@ Thursday- Thursday I worked on cleaning up and commenting on my final Delta Arm 
 Friday- My groups biggest issue entering this year was figuring out how to get the Delta Arm code to work. We didn't know what each variable stood for and what variables needed to be changed. After careful examination, we now know how to create a Delta Arm, and I wanted to ensure future students could do the same. For this reason, I spend Friday creating a file which explains how to create a delta arm and get it running successfully. I created a step by step formula on how to initialize a Delta Arm, with pictures, python code, and many lists. I am excited with how this came out and to include final touches early next week. Additionally, I hope to get a group of individuals next week to review my file and relay if it makes sense and seems simple.
 
 **A picture I am including in my text file which details what the many constants required stand for
+
 ![Constants image](https://github.com/dylanbien/Portfolio/wiki/images/Dec10.gif)
