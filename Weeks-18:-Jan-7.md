@@ -10,4 +10,4 @@ Friday- Friday we continued working with the varying currents on the end effecto
 
 **In addition to working on the end effector this week, my group briefly set to work editing the background image...below is the final image. We included instructions on the screen to make it easier for the user to understand 
 
-![Tablet in screen](https://github.com/dylanbien/Portfolio/wiki/images/jan7.jpg)
+![new background](https://github.com/dylanbien/Portfolio/wiki/images/jan7.jpg)
