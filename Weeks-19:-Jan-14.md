@@ -10,4 +10,4 @@ Friday- Due to the final schedule, I didn't have engineering Friday.
 
 
 *A diagram describing how the light sensor was connected to the arduino
-![adafruit](https://github.com/dylanbien/Portfolio/wiki/images/jan14.jpeg)
+![adafruit](https://github.com/dylanbien/Portfolio/wiki/images/jan14.png)
