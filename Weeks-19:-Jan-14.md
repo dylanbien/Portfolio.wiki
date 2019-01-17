@@ -7,3 +7,7 @@ Wednesday- After doing some research on the motors, we noticed we could make the
 Thursday- Today I worked on a side project for Mrs. Woods testing a light sensor for the Gumball Machine. The machine needs to measure when the gumball drops through a specific spot in the game. In order to set it up, I had created a breadboard and connected the correct wires to the correct spots on the Arduino. The wires were connected to ports SCL, SDA, ground, and power. From there I installed and ran the test code. I edited this test code so it would print out "found the ball" when the light was less than 26mm away. While testing the code, I ran into a few issues. For one, the code would randomly jump down to values like 7 or 11mm. I believe this was because the hole the light from the sensor traveled through was too small and would sometimes interfere. Additionally, if the ball was traveling too quickly, the sensor would sometimes not pick it up. However, after speaking with Mrs. Woods, during the game, the ball would be traveling relatively slowly so this won't prove an issue. The small hole is going to be fixed and I hope to continue testing next week.
 
 Friday- Due to the final schedule, I didn't have engineering Friday.
+
+
+*A diagram describing how the light sensor was connected to the arduino
+![adafruit](https://github.com/dylanbien/Portfolio/wiki/images/jan14.jpg)
