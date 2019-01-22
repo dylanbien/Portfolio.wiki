@@ -1,3 +1,3 @@
 Monday- There was no school on Monday due to Martin Luther King Jr. Day
 
-Tuesday- 
+Tuesday- On Tuesday my partners and I continued debugging our code. We noticed that when we had the arm move in a straight line it would often move in a slight angle. Looking at the arm, we believed it was because it the box that was holding the arm was not parallel to the monitor. In order to fix this, we had everyone in the group stand next to a side and turn it until it was parallel.
