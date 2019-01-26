@@ -6,6 +6,10 @@ Wednesday- Today we started by adding weight to the bar with the hope that it wo
 
 Thursday- Today we got the solenoid fully working! I began class by going to the machine shop and making the bar skinnier. After returning, I added a stopper right below the solenoid and connected it to the bar to prevent the bar from going up to much. This means that when the solenoid was pressed The bar would go up until getting stopped by the stopper. Then, when it was turned off the bar would drop instead of getting stuck up top. After this, I spent some time cleaning up our area. There were random hex keys and pens all over the were preventing us from working. I put everything away in the correct spot and our station ended up looking much nicer!
 
+Friday- After getting the solenoid working it was time to add it to the main code. In order to do this, we went into the display.py code and added to the move_arm() and rotate_arm() function. We added the arm.solenoid_up when we wanted to drop the penguin and arm.solenoid_down when we wanted to pick up the penguin. After doing some testing, we noticed that the solenoid got very hot. This was an issue in the past, and at times the solenoid even started smoking, but we never really knew why. After looking into it, we realized the solenoid was a 12-volt solenoid, but we were providing it with 24-volts. Initially, we considered utilizing a voltage divider to fix this issue but decided against it due to the amount soldering and wiring required. Mr. Harlow came to our rescue when he appeared with a simple 12-volt power supply—our savior. We shut everything off, installed the new power supply, and did some minor testing. There was no excessive heat present, but we will continue to monitor it in the future.
+
+
+
 
 *The entire solenoid contraption
 ![solenoid](https://github.com/dylanbien/Portfolio/wiki/images/jan21.jpeg)
