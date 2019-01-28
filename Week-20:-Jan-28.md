@@ -1,1 +1,1 @@
-Monday
+Monday- Today my partners and I worked to redesign the location of the obstacles within the game. We decided that placing the obstacles in a random location, as we had in the past, provides for an opportunity for impossible games or games that should be easy to be super hard and vice versa. In order to so, we created an array, called “easy obstacles, medium obstacles, or hard obstacles” of arrays and the code would randomly choose one of the many arrays and populate it
