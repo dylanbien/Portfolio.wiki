@@ -2,7 +2,7 @@ Monday- Today my partners and I worked to redesign the location of the obstacles
 
 Tuesday- Tuesday my partners and I continued testing the different game modes. The first thing we noticed was that the arm was still not moving consistently. As it got further away from its center, it would veer slightly and not travel in a straight line. To fix this, our group decided to shrink the grid. Doing so would make all boxes closer to the center which would reduce the torque of the arms at the farthest away points. In doing so, we had to recalibrate the movement of the arm. We had to redetermine, through trial and error, the starting point of the arm and the necessary x and y change between each box. After finishing this, we continued testing. We realized that we made most of our hard modes too difficult. When making them, I forgot about the fact that the bear would chase the penguin; I made the path for the bear too easy and thus the bear would eat the penguin no matter the path it took. In the future, my partners and I hope to continue debugging and finalizing our project, ensuring that it is possible to win with each game mode.
 
-Wednesday- Wednesday I was not in engineering because I was at GVHJHS helping out with the Engineering Academy's interviews.
+Wednesday- Wednesday I was not in engineering because I was at GVJHS helping out with the Engineering Academy's interviews.
 
 *An example of how our group plotted out the game boards on Monday
 ![game board](https://github.com/dylanbien/Portfolio/wiki/images/jan28.jpeg)
