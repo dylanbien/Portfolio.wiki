@@ -4,5 +4,7 @@ Tuesday- Tuesday my partners and I continued testing the different game modes. T
 
 Wednesday- Wednesday I was not in engineering because I was at GVJHS helping out with the Engineering Academy's interviews.
 
+Thursday- As today was a short day, I spent time organizing our wires. For the past few weeks, we have been moving, replacing, and adding a number of parts, connecting them with little regard for organization. I began by going through and getting rid of all the unnecessary wires. This meant the extra wire from the old sensor on the end effector and the 24-volt connector we replaced with a 12-volt connector for the solenoid were removed. Additionally, all the motor and sensor wires were tangled together; I disconnected them from the raspberry pi and reconnected them with no tangling present. Lastly, getting rid of the sensor wire above meant undoing the wrapping that had been done to hold this set of wires together. I ended class by rewrapping the three sets of wires: solenoid, sensor, and stepper motor wires, that are all part of the end effector. 
+
 *An example of how our group plotted out the game boards on Monday
 ![game board](https://github.com/dylanbien/Portfolio/wiki/images/jan28.jpeg)
