@@ -8,4 +8,6 @@ Thursday- Today we continued wiring for the gantry game. First, we reduced the l
 
 Friday- Today I transitioned to the electronics on the Kundt's tube. As this project had nearly finished its programming, it was time to get the wires cleaned up in case it is going to leave the DPEA and enter the real world. First, we focused on the wiring for the amp. We cut down and shortened the wires that connected the Cyprus chip to the slush engine. We did this by switching out some of the longer wires for shorter ones. Also, wires the were soldered required us to cut them and then use double sided crimps. After that, we transitioned to the wiring that connected the power to the slush engine. The slush required three ports that needed power, and previously the set up was using two separate wires. We consolidated this down to one single wire that had three sets coming off of it. We ended the day by beginning to shorten some of the motor and sensor wires that got plugged into the slush engine. 
 
+
+**The final electronics for the Gantry Game
 ![gantry game electronics](https://github.com/dylanbien/Portfolio/wiki/images/feb4.jpeg)
