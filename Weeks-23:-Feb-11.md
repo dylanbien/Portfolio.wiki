@@ -6,5 +6,8 @@ Wednesday- My partners and I began the day by finishing up the ODrive controller
 
 Thursday- Today was the day that we turned on the Conference Room Sand Table! In order to do so, we went through the parts one at a time, turning them all on separately. First, we took all the fuses out and just turned the system on, testing out the power hub and the switch we made. After this worked, we got the Raspberry Pi and Pi Juice connected and turned on. Following, we went through, plugged in, and tested the motor controllers. After those worked it was time for the scariest part, turning on the ODrive controllers. In order to do this, we started by plugging in the 5 amp fuse, turning it on, and after ensuring nothing blew, plugging in the 15 amp fuse. Thankfully all the electronics were plugged in correctly, so now it is time to code! In the coming week, we hope to begin basic testing of the different ODrive motors. First getting them connected to the Pi and then seeing if we can connect, calibrate, and have them run.
 
+Friday- There was no school Friday due to the President's day long weekend
+
+**The center arm fully connected to the confrence room sand table
 
 ![Constants image](https://github.com/dylanbien/Portfolio/wiki/images/feb11.jpeg)
