@@ -8,6 +8,6 @@ Thursday- Today was the day that we turned on the Conference Room Sand Table! In
 
 Friday- There was no school Friday due to the President's day long weekend
 
-**The center arm fully connected to the confrence room sand table
+**The center arm fully connected to the Conference Room Sand Table
 
-![Constants image](https://github.com/dylanbien/Portfolio/wiki/images/feb11.jpeg)
+![arm image](https://github.com/dylanbien/Portfolio/wiki/images/feb11.jpeg)
