@@ -21,3 +21,5 @@ Friday- My groups biggest issue entering this year was figuring out how to get t
 **A picture I am including in my text file which details what the many constants required represent and  stand for
 
 ![Constants image](https://github.com/dylanbien/Portfolio/wiki/images/Dec10.gif)
+
+![Constants image](https://github.com/dylanbien/Portfolio/wiki/images/Dec10.gif)
