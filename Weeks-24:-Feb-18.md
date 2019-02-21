@@ -6,4 +6,4 @@ Wednesday- We began the day by testing yesterday’s theory about the broken ODr
 
 Thursday- Today we tested out this new, stronger power bank. After testing, with this new power bank, we were able to draw up “35” amps of current. This value is unique to the three wired motor and thus not precisely 35 (thus why I put it in parenthesis). We were able to get the motor turning, but after multiple uses it stopped working. We worried that this may have caused some sort of damage to the power bank (we need to do more testing in the future). To fix this issue, we ordered some larger, stronger batteries that we hope to arrive early next week. After this, we worked to the get the move_in_straight_line function tested. To do this, the code would take a staring point, ending point, and angle change, and print out an array of angles, radii, and radii change that would make a straight line. After, it would print out a graph with the corresponding radius and angle plotted.(Example of both in picture below). 
 
-![Constants image](https://github.com/dylanbien/Portfolio/wiki/images/Dec10.gif)
+![Constants image](https://github.com/dylanbien/Portfolio/wiki/images/jan18_1.gif)
