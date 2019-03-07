@@ -4,4 +4,6 @@ Tuesday- The new circuit board arrived for the radius motors today. To start off
 
 Wednesday- We began the day by testing out the board. Just as yesterday, port one was not working. The error it was throwing was ERROR_CURRENT_SENSE_SATURATION. We thought that maybe there was some flux that had gotten under some of the circuit chips when we were soldering which caused them to merge. So, we went into the machine shop and cleaned off the board again. Unfortunitly it still didn't work. Wondering if I could pinpoint the error, I got out the FLIR heat sensor and shone it on the board. We found the spots where it was getting hottest and cleaned those again. Regretibly, it still didn't work. We hope to continue testing out the board and see if we can better pinpoint where exactly the error is occuring. 
 
+** FLIR Images 
+
 ![Constants image](https://github.com/dylanbien/Portfolio/wiki/images/Dec10.gif)
