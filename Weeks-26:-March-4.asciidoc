@@ -2,4 +2,4 @@
 
 ** FLIR Images 
 
-![Constants image] (https://github.com/dylanbien/Portfolio/wiki/images/Dec10.gif)
+![Constants image](https://github.com/dylanbien/Portfolio/wiki/images/Dec10.gif)
