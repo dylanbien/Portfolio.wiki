@@ -6,4 +6,4 @@ Wednesday- We began the day by testing out the board. Just as yesterday, port on
 
 ** FLIR Images 
 
-![Constants image](https://github.com/dylanbien/Portfolio/wiki/images/Dec10.gif)
+![Constants image] (https://github.com/dylanbien/Portfolio/wiki/images/Dec10.gif)
