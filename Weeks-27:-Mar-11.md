@@ -1,1 +1,1 @@
-Monday
+Monday- After replacing the encoder on Friday, we noticed today that the wire connecting it was melted. For fear that this could cause issues in the future, we decided to spend the day replacing this wire. We got a brand new wire and started by cutting it down to size. From there we had to add the correct attachments to both sides. One side needed to be plugged into the encoder and the other to the ODrive board. In order to do this, we had to use specialty size inserts, and thus a unique, very small and precise crimper. We spent a while practicing with 
