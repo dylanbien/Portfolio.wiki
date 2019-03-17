@@ -8,4 +8,4 @@ Thursday- Today we got a new adafruit and tried testing it out. While we were ab
 
 Friday- While we were able to change the brightness of the lights on Thursday, we had no idea how to control it; we had been putting in totally random values and hoping for the best. Today, we hoped to figure out exactly how the PWM code worked and how to control it. We opened up the online manual, example codes, and the actual code on the adafruit board, but we were still stuck on what to do. For help, we talked to Leo, whose project was using the same board and code. We noticed that his code would set a pin, adjust the first PWM value, and always set the second value to 0. We did this and immediately got results. Full brightness was set_pwm(2,1,0) and barely on was set_pwm(2,4095,0). We created a loop that would slowly increase that second value and successfully saw the lights brighten and then dim. Now that we have tested with the individual colors, our group hopes to start testing out color mixing!
 
-![Test code](https://github.com/dylanbien/Portfolio/wiki/images/mar_11.jpeg)
+![Test code](https://github.com/dylanbien/Portfolio/wiki/images/mar_4.jpeg)
