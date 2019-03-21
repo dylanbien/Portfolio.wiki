@@ -5,3 +5,5 @@ Tuesday- Today was the day to test out the LED strip with all the wires connecte
 Wednesday- Our project is on hold due to mechanical fixes, so our group began a small side project to create a library that individuals could use to easily access and write to the Adafruit PCA9685 board. In order to do this, we created a class called adafruit_ease_lib with a number of functions inside it. There was an initialization function which would first find the adafruit and create the object. Once this was done, students can set values to high, low, or some percentage on. One unique aspect is that students can set the value on either one pin, an array of pins, or all pins. After completing this, we wanted to create a capability for this class to turn a servo. We had difficulty determining the correct PWM values for the servo and set up an oscilloscope to help us. Class ended, but we hope to continue using this to get the servo turning in the future!
 
 Thursday- 
+
+![Test code](https://github.com/dylanbien/Portfolio/wiki/images/mar_11.jpeg)
