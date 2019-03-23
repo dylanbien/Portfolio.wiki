@@ -8,6 +8,6 @@ Thursday- After speaking to Mr. Harlow, our group learned that the location of t
 
 Friday- Today we finished up the math for setting the position of the servo and implemented and tested it. To do the calculations, I did a dimensional analysis, going from percent to degrees to PWM value. After we got this working and tested, we decided that we should create a function that can help individuals calibrate their servos. Every servo is unique, and this means every servo takes different PWM values for its locations. We wanted a code that users could interact with from the terminal. In the code, users would be given our pre-determined center estimate. They could change the PWM value by whatever they want. After, the code would do the same for the left and right limits. Following the break, we are hoping the materials arrive so we can create the new, working electronics for the lights and implement our new library!
 
-**The osscillator used to help us determine the correct PWM values for the servo
+**The oscilloscope used to help us determine the correct PWM values for the servo
 
 ![Test code](https://github.com/dylanbien/Portfolio/wiki/images/mar_18.jpeg)
