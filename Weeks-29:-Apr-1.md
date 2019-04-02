@@ -1,1 +1,1 @@
-Monday-
+Monday- Today my partners and I 
