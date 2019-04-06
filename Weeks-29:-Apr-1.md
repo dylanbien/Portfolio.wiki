@@ -8,6 +8,7 @@ Thursday- While the new parts were overnighted, we don't believe they are going 
 
 Friday- Unfortunately, the parts didn't arrive until the end of class so we were not able to finish up the lights. Instead, we started up a new, side project: creating the UI for digicomp. In this UI, the makers wanted us to create a series of initialization steps and directions so a user should set up and run the digicomp board. We worked today to get the initialization steps done. We first found and added the pictures given to us to the repository. We placed them into a folder and then worked to resize and place them. While we were not able to finish, this is something we are excited to continue working on when we are waiting or dividing up parts of the Conference Room Sand Table.
 
+
 **The initial wiring created on Monday for the lights circuit board
 
 
