@@ -8,4 +8,8 @@ Thursday- Wondering if the connection issue was a problem with our wires, we tri
 
 Friday- Today we continued working to get the two motors working simultaneously. We started by checking to see if the two odrives were updated to the same firmware. Interestingly, they were not, one was set to version 4.6 and the other to 4.7. Thus, we went into the terminal, typed sudo odrive dfu and upgraded them both to version 4.8. After this, we stopped seeing connection issues. From there we went to run the two at the same time and realized that one of the motors was not working. After careful examination, we noticed that the encoder wires on port 1 had shorted. Interestingly, this is something that has happened multiple times...same port and the same issue. We spent the rest of the day investigating this issue in an attempt to discover its cause.  
 
+
+** Code used to connect to two odrives
+
+
 ![Constants image](https://github.com/dylanbien/Portfolio/wiki/images/april_8.png)
