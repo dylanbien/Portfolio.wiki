@@ -1,1 +1,1 @@
-Mon
+Monday- We ended Friday with a broken Odrive and a forum post to Odrive community. Upon returning on Monday we received a nice response from Oscar, the head of Odrive. He mentioned that our issue was either a ground problem, a shorted motor, or both. He recommended that we take an ohm-meter and test out continuity and grounding across different wires. We started by testing out the motor. 
