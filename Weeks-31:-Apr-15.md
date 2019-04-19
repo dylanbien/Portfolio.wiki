@@ -6,5 +6,6 @@ Wednesday- After getting the lower system connected yesterday, we reconnected an
 
 Thursday- Today we worked to implement Albert's code into our project. We worked with him to adjust and edit the code so that it matches up with what we want it to do. Similar to his original code, it would calculate the number of pieces and the actual value of these pieces before the motor moved. We then used these values to move from one point to the other at some desired time. Once this was completed, we worked to test it. We moved the motor to a different location with different times to see if it worked. After playing around with the variables, we found some constants that worked well. Then, we tried to test out drawing a swirl. We booted up the lower device, connected a marker to the radius so we could track its movement, and successfully drew a swirl! This was very exciting as it was the first time we started drawing some sort of shape. Continuing, we hope to do further testing and drawing. 
 
+**The first swirl we created on Thursday traced with a black whiteboard marker
 
-![Constants image](https://github.com/dylanbien/Portfolio/wiki/images/apr_15.jpg)
+![Constants image](https://github.com/dylanbien/Portfolio/wiki/images/apr_15.jpeg)
