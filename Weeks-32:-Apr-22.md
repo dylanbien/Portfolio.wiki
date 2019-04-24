@@ -8,3 +8,7 @@ Wednesday- Today we worked to close out all hardware issues and begin programmin
 Thursday- I was on a trip visiting colleges today.
 
 Friday- I was still gone visiting schools today.
+
+**The final, soldered ODrive on our project
+
+![Constants image](https://github.com/dylanbien/Portfolio/wiki/images/apr_22.jpeg)
