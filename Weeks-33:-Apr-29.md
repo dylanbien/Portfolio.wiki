@@ -6,7 +6,7 @@ Wednesday- Today we started by installing the new piece that would hold up the c
 
 Thursday- Today we continued to make designs in the sand. The first thing we did was adapt the code so we could make outward facing swirls. We noticed something was being made negative in the code when it was supposed to be positive, so to fix this, we changed the velocity variable to a negative. This flipped the sign of all our calculated variables and the code started to worked. Next, we tested out the speed of the theta motor. We tried increasing the speed and then proceeded to adjust the straight line code for this new period. After we fixed this, we drew a triangle in the sand. Following, we worked to create a sinusoidal-like pattern. We coded it up and did some basic testing. In the future, we will continue coding up new designs and perfecting our old ones. 
 
-Friday-
+Friday- Now that we could make one triangle, we wanted to be able to make multiple triangles. In order to do this, we created a loop that would make continuous triangles until it reached the outside or inside limit. In addition, we adjusted the code so that the triangles would be offset by a certain distance. We determined that a distance of 12,000 for every full rotation of the theta was best. Following, we adjusted the sinusoidal code. We made it so that it could create a sine-like design continuously. Coming up, we hope to continue brainstorming and coding ideas. 
 
 **Our first ever design in the sand!
 
