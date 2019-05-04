@@ -6,6 +6,8 @@ Wednesday- Today we started by installing the new piece that would hold up the c
 
 Thursday- Today we continued to make designs in the sand. The first thing we did was adapt the code so we could make outward facing swirls. We noticed something was being made negative in the code when it was supposed to be positive, so to fix this, we changed the velocity variable to a negative. This flipped the sign of all our calculated variables and the code started to worked. Next, we tested out the speed of the theta motor. We tried increasing the speed and then proceeded to adjust the straight line code for this new period. After we fixed this, we drew a triangle in the sand. Following, we worked to create a sinusoidal-like pattern. We coded it up and did some basic testing. In the future, we will continue coding up new designs and perfecting our old ones. 
 
+Friday-
+
 **Our first ever design in the sand!
 
 ![Constants image](https://github.com/dylanbien/Portfolio/wiki/images/apr_29.jpg)
