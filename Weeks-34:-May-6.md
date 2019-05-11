@@ -7,3 +7,7 @@ Wednesday- Today I took a slight break from the sand table to work on making a c
 Thursday- I was gone taking an AP exam during class today
 
 Friday- Unfortunately, our project has been having some major issues with the transmission so we were scrambling to see what we could do to prepare for Maker Faire. We went on a hunt and found some good magnets from Mr. Miller to get rid of the iron shavings in the sand. We spent the better part of 1st period running the magnets through the sand and cleaning it out. Following, we worked on the user interface. We were having some trouble running the code so we worked with Paul to get it all up and running. After, we began assigning commands to the different buttons. While we are still having problems getting the UI running, we hope to work with Paul Monday to get it all fixed.
+
+**A super cool design we made in the sand early this week 
+
+![Perpetual Motion Device](https://github.com/dylanbien/Portfolio/wiki/images/may_6.jpeg)
